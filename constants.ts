@@ -1,0 +1,3 @@
+
+export const UMBRAL_CORRIENTE_CALOR = 2.0;
+export const UMBRAL_CORRIENTE_FRIO = 0.25;

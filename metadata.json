@@ -1,0 +1,5 @@
+{
+  "name": "Ultimate Comparative Analyzer",
+  "description": "An advanced dashboard to upload, analyze, and visually compare performance data from two different machines, focusing on heating and cooling cycles.",
+  "requestFramePermissions": []
+}
